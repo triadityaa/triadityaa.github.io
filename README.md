@@ -29,21 +29,6 @@ All text lives in one place: [`src/data/content.js`](src/data/content.js).
 Every label has an `en` and `id` version. Edit there — no need to touch the
 components.
 
-### Projects
-
-Projects live in two arrays in `src/data/content.js`:
-
-- **`featuredProjects`** — large cards with a live link + screenshot.
-- **`moreProjects`** — compact rows (name, one-line summary, tools, year).
-
-Featured screenshots are stored in `public/projects/*.png`. To refresh them,
-run `bash scripts/fetch-shots.sh` (captures each live URL via thum.io). To use
-your own image, drop a file into `public/projects/` and point `image` at it,
-e.g. `image: '/projects/my-shot.png'`. If `image` is empty, a clean placeholder
-with the project name is shown instead.
-
-To make a `moreProjects` row clickable, add a `link: 'https://…'` field to it.
-
 ## Project structure
 
 ```
@@ -53,7 +38,7 @@ src/
   lib/                   gsap registration + text-splitting helpers
   hooks/                 Lenis smooth-scroll hook
   components/            Preloader, Cursor, Navbar, Hero, Marquee,
-                         About, Work, Experience, Education, Skills, Contact
+                         About, Product, Experience, Education, Skills, Contact
   styles/global.css      design tokens (colours, type, spacing)
 ```
 

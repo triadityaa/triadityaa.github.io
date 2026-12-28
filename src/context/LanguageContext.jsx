@@ -8,14 +8,22 @@ const STORAGE_KEY = 'portfolio-lang'
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState(() => {
     if (typeof window === 'undefined') return 'en'
-    const saved = window.localStorage.getItem(STORAGE_KEY)
-    if (saved === 'en' || saved === 'id') return saved
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY)
+      if (saved === 'en' || saved === 'id') return saved
+    } catch {
+      // Storage diblokir browser: lanjut pakai bahasa browser.
+    }
     // Default to Indonesian for id-* browsers, English otherwise.
     return navigator.language?.toLowerCase().startsWith('id') ? 'id' : 'en'
   })
 
   useEffect(() => {
-    window.localStorage.setItem(STORAGE_KEY, lang)
+    try {
+      window.localStorage.setItem(STORAGE_KEY, lang)
+    } catch {
+      // Storage diblokir: pilihan bahasa tidak disimpan.
+    }
     document.documentElement.lang = lang
   }, [lang])
 

@@ -43,7 +43,7 @@ export default function Product() {
       <div className="container">
         <div className="section-head">
           <h2 className="section-label">{t.sections.product}</h2>
-          <span className="section-index">/ 03</span>
+          <span className="section-index">/ 02</span>
         </div>
 
         <div className="product__list">

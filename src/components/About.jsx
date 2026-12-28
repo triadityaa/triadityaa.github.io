@@ -52,7 +52,7 @@ export default function About() {
         scrollTrigger: { trigger: root.current, start: 'top 75%' },
       })
     },
-    { scope: root, dependencies: [lang] }
+    { scope: root, dependencies: [lang], revertOnUpdate: true }
   )
 
   return (
