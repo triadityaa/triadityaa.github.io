@@ -42,6 +42,7 @@ export const marquee = [
 export const ui = {
   en: {
     langLabel: 'EN',
+    skipToContent: 'Skip to content',
     nav: {
       home: 'Home',
       about: 'About',
@@ -95,6 +96,7 @@ export const ui = {
   },
   id: {
     langLabel: 'ID',
+    skipToContent: 'Langsung ke konten',
     nav: {
       home: 'Beranda',
       about: 'Tentang',
