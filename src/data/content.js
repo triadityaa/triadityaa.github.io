@@ -8,8 +8,6 @@ export const personal = {
   name: 'Tri Aditya Agustiawan',
   initials: 'TA',
   email: 'triadityaagustiawan.ta@gmail.com',
-  phone: '+62 819 9970 1932',
-  phoneHref: '+6281999701932',
   location: 'Denpasar, Indonesia',
   socials: [
     { label: 'GitHub', handle: 'triadityaa', url: 'https://github.com/triadityaa' },
