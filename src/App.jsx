@@ -21,7 +21,7 @@ export default function App() {
   const lenisRef = useRef(null)
   // Reduced-motion users skip the preloader intro entirely (no scroll lock).
   const [intro, setIntro] = useState(!reduced)
-  const { lang } = useLanguage()
+  const { lang, t } = useLanguage()
 
   useSmoothScroll(
     useCallback((lenis) => {
@@ -77,7 +77,7 @@ export default function App() {
   return (
     <>
       <a className="skip-link" href="#main">
-        Skip to content
+        {t.skipToContent}
       </a>
       <Cursor />
       {intro && <Preloader onComplete={handleIntroDone} />}
