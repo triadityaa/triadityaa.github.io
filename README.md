@@ -16,6 +16,8 @@ Pages via the workflow in `.github/workflows/deploy.yml` (builds on every push t
 
 ## Getting started
 
+Requires Node.js 20.19+ or 22.12+ (the deploy workflow uses Node 24).
+
 ```bash
 npm install      # install dependencies
 npm run dev      # start the dev server (http://localhost:5173)
