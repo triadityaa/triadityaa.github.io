@@ -73,7 +73,9 @@
 }
 
 .hero__title {
-  font-size: clamp(2.6rem, 15vw, 14rem);
+  /* "Agustiawan®" is ~5.41em wide and .hero__line clips overflow, so the cap
+     must fit the 1160px container content: 13rem (208px) * 5.41 = ~1125px */
+  font-size: clamp(2.6rem, 15vw, 13rem);
   line-height: 0.86;
   margin: 0;
   letter-spacing: -0.05em;
